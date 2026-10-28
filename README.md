@@ -64,8 +64,6 @@
 
 </details>
 
-另有 [LiteParse 并排表格分离修复](https://github.com/run-llama/liteparse/pull/392) 正在评审。
-
 [全部对外 PR](https://github.com/pulls?q=is%3Apr+author%3AChengyunlai+-user%3AChengyunlai) · [已合并贡献](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AChengyunlai+-user%3AChengyunlai)
 
 <sub>贡献状态核对于 2026-10-28；最新进展以对应 PR 为准。</sub>
