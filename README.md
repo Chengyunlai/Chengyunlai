@@ -9,15 +9,19 @@
 
 ## 我在做什么
 
-### MySSH · 把服务器工作放进同一个工作区
-
-连接服务器后，在一个应用里处理终端、远程文件、监控与数据库，减少工具之间的来回切换。桌面版与终端版共用 SSH / SFTP 核心，通过独立插件扩展能力。
-
-[![MySSH 桌面终端](https://raw.githubusercontent.com/Chengyunlai/my-ssh/master/docs/screenshots/02-terminal.png)](https://github.com/Chengyunlai/my-ssh)
-
-**我在意的部分：** 从连接到完成工作的连续体验，以及桌面、TUI 与插件之间清晰的职责边界。
-
-[源码与功能](https://github.com/Chengyunlai/my-ssh) · [下载安装](https://github.com/Chengyunlai/my-ssh/releases) · [插件市场](https://github.com/Chengyunlai/my-ssh-plug)
+<table>
+<tr>
+<td width="280" valign="top">
+<a href="https://github.com/Chengyunlai/my-ssh"><img src="https://raw.githubusercontent.com/Chengyunlai/my-ssh/master/docs/screenshots/02-terminal.png" alt="MySSH 桌面终端" width="260" /></a>
+</td>
+<td valign="top">
+<h3>MySSH · 服务器工作区</h3>
+<p>在一个应用里处理终端、远程文件、监控与数据库。桌面版与终端版共用 SSH / SFTP 核心，通过插件扩展能力。</p>
+<p><strong>我在意：</strong>从连接到完成工作的连续体验，以及桌面、TUI 与插件之间清晰的职责边界。</p>
+<p><a href="https://github.com/Chengyunlai/my-ssh">源码与功能</a> · <a href="https://github.com/Chengyunlai/my-ssh/releases">下载安装</a> · <a href="https://github.com/Chengyunlai/my-ssh-plug">插件市场</a></p>
+</td>
+</tr>
+</table>
 
 ### Ops Agent · 先看见证据，再解释集群问题
 
@@ -35,15 +39,19 @@
 
 [代码与课程](https://github.com/Chengyunlai/learn-agent-harness) · [配套小册](https://www.chengyunlai.top/zh/books/learn-claude-code) · [Agent 学习与项目导航](https://github.com/Chengyunlai/agent-blueprint)
 
-### CloudPlatter · 让音乐成为桌面的一部分
-
-播放网易云音乐时，让随曲目变化的封面、黑胶与唱臂留在 Mac 桌面。读取本机播放状态，保留熟悉的播放器与操作习惯。项目目前处于原型与兼容性验证阶段。
-
-[![CloudPlatter 胡桃木唱机桌面](https://raw.githubusercontent.com/Chengyunlai/cloud-platter/main/docs/images/cloud-platter-desktop.jpg)](https://github.com/Chengyunlai/cloud-platter)
-
-**我在意的部分：** 有氛围感的视觉与克制的动效，让日常使用软件也有一点乐趣。
-
-[源码与预览](https://github.com/Chengyunlai/cloud-platter)
+<table>
+<tr>
+<td width="280" valign="top">
+<a href="https://github.com/Chengyunlai/cloud-platter"><img src="https://raw.githubusercontent.com/Chengyunlai/cloud-platter/main/docs/images/cloud-platter-desktop.jpg" alt="CloudPlatter 胡桃木唱机桌面" width="260" /></a>
+</td>
+<td valign="top">
+<h3>CloudPlatter · 桌面唱机</h3>
+<p>让随网易云音乐曲目变化的封面、黑胶与唱臂留在 Mac 桌面，保留熟悉的播放器与操作习惯。目前处于原型与兼容性验证阶段。</p>
+<p><strong>我在意：</strong>有氛围感的视觉与克制的动效，让日常使用软件也有一点乐趣。</p>
+<p><a href="https://github.com/Chengyunlai/cloud-platter">源码与预览</a></p>
+</td>
+</tr>
+</table>
 
 ## 持续探索的方向
 
