@@ -11,6 +11,26 @@
 <table>
 <tr>
 <td width="260" valign="middle">
+<a href="https://happytyping.welllived.cn/"><img src="https://raw.githubusercontent.com/well-lived/happy-typing-releases/main/assets/typing-demo.gif" alt="Happy Typing 的像素小鸭和锦鲤打字动效" width="240" /></a>
+</td>
+<td valign="middle">
+<h3><a href="https://happytyping.welllived.cn/">Happy Typing</a></h3>
+<p>给 Mac 打字加上跟随光标的动效和键声，也可以设置休息提醒。</p>
+<p><a href="https://happytyping.welllived.cn/download/mac">下载 Mac 版</a> · <a href="https://github.com/well-lived/happy-typing-releases/releases">版本记录</a></p>
+</td>
+</tr>
+<tr>
+<td width="260" valign="middle">
+<a href="https://github.com/Chengyunlai/dsh-workbench"><img src="https://raw.githubusercontent.com/Chengyunlai/dsh-workbench/demo-assets/readme/2026-11-03-v1/read-code.png" alt="dsh-workbench 在 DeepSeek Harness 对话旁展示源码" width="240" /></a>
+</td>
+<td valign="middle">
+<h3><a href="https://github.com/Chengyunlai/dsh-workbench">dsh-workbench</a></h3>
+<p>DeepSeek Harness 的开发工作台。在对话旁读源码、跳转定义、查看 Git 差异和断点调试。</p>
+<p><a href="https://github.com/Chengyunlai/dsh-workbench#快速开始">安装</a> · <a href="https://github.com/Chengyunlai/dsh-workbench/releases">版本记录</a></p>
+</td>
+</tr>
+<tr>
+<td width="260" valign="middle">
 <a href="https://github.com/Chengyunlai/my-ssh"><img src="https://raw.githubusercontent.com/Chengyunlai/my-ssh/master/docs/screenshots/02-terminal.png" alt="MySSH 桌面终端" width="240" /></a>
 </td>
 <td valign="middle">
