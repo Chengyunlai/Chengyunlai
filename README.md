@@ -16,7 +16,7 @@
 <td valign="middle">
 <h3><a href="https://happytyping.welllived.cn/">Happy Typing</a></h3>
 <p>给 Mac 打字加上跟随光标的动效和键声，也可以设置休息提醒。</p>
-<p>GitHub Releases · DMG 累计下载 <strong><!-- downloads:happy-typing-dmg -->81 次</strong></p>
+<p>GitHub Releases · DMG 累计下载 <strong><!-- downloads:happy-typing-dmg -->88 次</strong></p>
 <p><a href="https://happytyping.welllived.cn/download/mac">下载 Mac 版</a> · <a href="https://github.com/well-lived/happy-typing-releases/releases">版本记录</a></p>
 </td>
 </tr>
@@ -27,7 +27,7 @@
 <td valign="middle">
 <h3><a href="https://github.com/Chengyunlai/dsh-workbench">dsh-workbench</a></h3>
 <p>DeepSeek Harness 的开发工作台。在对话旁读源码、跳转定义、查看 Git 差异和断点调试。</p>
-<p>npm · 累计下载 <strong><!-- downloads:dsh-workbench-npm -->5,206 次</strong></p>
+<p>npm · 累计下载 <strong><!-- downloads:dsh-workbench-npm -->5,962 次</strong></p>
 <p><a href="https://github.com/Chengyunlai/dsh-workbench#快速开始">安装</a> · <a href="https://github.com/Chengyunlai/dsh-workbench/releases">版本记录</a></p>
 </td>
 </tr>
